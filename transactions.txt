@@ -1,0 +1,3 @@
+I Internship_Paycheck 1500
+E Textbooks 220.75
+S Spotify_Premium 10.99 4
